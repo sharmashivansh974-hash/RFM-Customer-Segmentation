@@ -88,6 +88,8 @@ Dashboard file: `RFM Dashboard.pbix`
 
 Open the PBIX file using Microsoft Power BI Desktop.
 
+![RFM Power BI Dashboard](RFM_Dashboard.png)
+
 ## Repository Structure
 
 ```text
